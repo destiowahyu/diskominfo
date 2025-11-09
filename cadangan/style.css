@@ -1,0 +1,89 @@
+/* Style untuk elemen-elemen umum */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Style untuk elemen container */
+.container {
+    width: 80%;
+    max-width: 800px;
+    margin: 0 auto;
+    font-family: Arial, sans-serif;
+}
+
+/* Style untuk elemen h1 */
+h1 {
+    text-align: center;
+    color: #333;
+    margin: 20px 0;
+}
+
+/* Style untuk elemen p */
+p {
+    text-align: justify;
+    color: #666;
+    margin: 10px 0;
+}
+
+/* Style untuk elemen form */
+form {
+    background-color: #f0f0f0;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Style untuk elemen form-group */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin: 10px 0;
+}
+
+/* Style untuk elemen label */
+label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* Style untuk elemen input dan textarea */
+input, textarea {
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* Style untuk elemen button */
+button {
+    background-color: #333;
+    color: #fff;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Style untuk media query */
+@media screen and (max-width: 600px) {
+    /* Ubah lebar container menjadi 100% */
+    .container {
+        width: 100%;
+    }
+
+    /* Ubah arah flex menjadi baris untuk form-group */
+    .form-group {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    /* Ubah lebar label menjadi 30% */
+    label {
+        width: 30%;
+    }
+
+    /* Ubah lebar input dan textarea menjadi 70% */
+    input, textarea {
+        width: 70%;
+    }
+}

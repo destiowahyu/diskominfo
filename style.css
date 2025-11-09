@@ -1,0 +1,43 @@
+
+/* CSS tambahan untuk menyesuaikan tampilan */
+
+
+.jumbotron {
+    background-color: #f8f9fa;
+    padding: 80px 20px;
+}
+
+.navbar-nav .nav-item:nth-child(1) .nav-link {
+    color: #0f0f0f; /* Change color for "Beranda" */
+}
+
+.navbar-nav .nav-item:nth-child(2) .nav-link {
+    color: #0f0f0f; /* Change color for "Profil" */
+}
+.navbar-nav .nav-item:nth-child(3) .nav-link {
+    color: #0f0f0f; /* Change color for "Beranda" */
+}
+
+.navbar-nav .nav-item:nth-child(4) .nav-link {
+    color: #0f0f0f; /* Change color for "Profil" */
+}
+
+.navbar-nav .nav-item:nth-child(5) .nav-link {
+    color: #0f0f0f; /* Change color for "Profil" */
+}
+
+.navbar-brand img {
+    max-height: 40px;
+}
+
+footer {
+    background-color: #343a40;
+    color: #fff;
+    padding: 20px 0;
+    margin-top: 50px;
+}
+
+footer p {
+    margin-bottom: 0;
+}
+

@@ -1,0 +1,52 @@
+
+/* Ubah warna, font, dan gambar sesuai dengan keinginan Anda */
+.jumbotron {
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+.jumbotron h1 {
+    font-size: 4rem;
+}
+
+.card {
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.1);
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-body {
+    text-align: center;
+}
+
+.card-title {
+    font-weight: bold;
+}
+
+.footer {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Kontainer untuk menampung informasi kontak dan peta */
+.contact-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px;
+}
+
+/* Informasi kontak */
+.contact-info {
+    width: 40%;
+}
+
+/* Peta atau maps dari kantor diskominfo kota semarang */
+.contact-map {
+    width: 50%;
+}
